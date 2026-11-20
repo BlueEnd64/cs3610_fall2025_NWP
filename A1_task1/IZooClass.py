@@ -1,38 +1,30 @@
 from IAnimalClass import IAnimal
-from AnimalFactoryClass import AnimalFactory
+# from AnimalFactoryClass import AnimalFactory
 
 from typing import Type
 from abc import abstractmethod
 
 class IZoo():
     def __init__(self) -> None:
-        self._animals: list[Type[IAnimal]]=[]
+        self.__animals: list[IAnimal]
+        self.__name: str
     
-    @property
-    @abstractmethod
-    def Animal(self) -> list:
+    def get_itinerary(self) -> str:
         pass
     
-    @property
-    @abstractmethod
-    def itinerary(self) -> str:
-        pass
+    
     
     @abstractmethod
-    def askEachAnimalSaySomething():
+    def create_animals() -> None:
         pass
     
-    @abstractmethod
-    def create_Animal() -> None:
-        pass
-    
-    def startVisit(self) -> None:
-        animals= self.Animal() 
-        zoosAnimals=list(map(AnimalFactory.create_Animal,animals))
+    def show_animals(self) -> None:
+        animals= self.create_animals() 
+        # zoosAnimals=list(map(AnimalFactory.create_Animal,animals))
         
-        print(self.itinerary())
-        
-        for zoosAnimal in zoosAnimals:
+        for zoosAnimal in animals:
+            
             if zoosAnimal:
-                self._animals.append(zoosAnimal)
-                print(zoosAnimal.objType + zoosAnimal.say) # this works but the creation of the animal objects come first, and the animal is not show doing it.  
+                #self.__animals.append(zoosAnimal)
+                print(zoosAnimal.say()) # this works but the creation of the animal objects come first, and the animal is not show doing it.  
+    

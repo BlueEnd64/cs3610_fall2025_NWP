@@ -1,27 +1,23 @@
 from IZooClass import IZoo
-
+from LionsClass import lions
+from ElephantsClass import elephants
+from PenguinsClass import penguins
+from WhiteBearsClass import whiteBears
 
 class TorontoZoo(IZoo):
     
     def __init__(self) -> None:
         super().__init__()
+        self.__name="toronto"
+        self.__animals=['lions','elephants','penguins','white bears']
     
-    def Animal(self):
-        return ['lions','elephants','penguins','white bears']
     
+    def create_animals(self) -> list:
+        return [lions, elephants ,penguins,whiteBears]
     
-    def itinerary(self):
+    def get_itinerary(self):
         return "Welcome to the Toronto Zoo! Our Itinerary: 1) African Savanna. 2) Tundra Trek \n"
     
-    """
-    def startVisit(self) -> None:
-        animals= self.Animal() 
-        zoosAnimals=list(map(AnimalFactory.create_Animal,animals))
-        
-        for zoosAnimal in zoosAnimals:
-            if zoosAnimal:
-                self._animals.append(zoosAnimal)
-                print(zoosAnimal.say) # this works but the creation of the animal objects come first, and the animal is not show doing it.  
-                """
+    
                 
 
