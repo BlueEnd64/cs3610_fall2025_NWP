@@ -1,4 +1,0 @@
-
-
-class hourlyEmployees():
-    pass
