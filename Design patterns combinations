@@ -1,0 +1,43 @@
+For the creational pattern we have
+Factory Method
+AbstractFactory
+Builder
+
+For Structural Patterns we have
+Adapter
+Bridge
+Facade
+Composite
+
+For Behavioral Patterns we have 
+Chain of Responsibiliy
+Observer
+Strategy
+Template Method
+Visitor
+State
+Memento
+
+
+AbstractFactory and Bridge, whare the complex abstractions of the Bridge are encapsulated by the abstractFactory
+
+
+Builder and Composite, the trees can be maded by the builder with recursive construction steps.
+
+Builder and Bridge, the director class (from Builder) can play the role of the abstraction, and the different builder act as implemntations.
+
+
+Bridge, State, and Strategy, all solve different problems using the same base of composition, so they may not need to be used together. 
+
+Facade and Adapter, should not be used togther.
+
+Composite and Chain of Responsibility, are often used togther as a leaf may pass a request up the chain/tree
+
+Composite and Visitor, a Vistor can execute an operation over an entire tree
+
+Chain of Responsibiliy and Observer, address the same thing
+
+Strategy and template Method, do the same thing but work at different levels Strategy on the object level, and template Method on the class level(which is static), so don't use them togther
+
+Strategy and State, State can be considered as an extension of Strategy both change the behavior of the contexts with another helper object. Strategy does not let objects alter the state of the context at will.
+ 
